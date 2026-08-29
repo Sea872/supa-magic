@@ -1,0 +1,25 @@
+{
+  "name": "supabase-magic-link",
+  "version": "1.0.0",
+  "description": "Generate Supabase magic sign-in links",
+  "main": "index.js",
+  "bin": {
+    "supabase-magic-link": "bin/magic-link.js"
+  },
+  "scripts": {
+    "magic-link": "node bin/magic-link.js"
+  },
+  "keywords": [
+    "supabase",
+    "magic-link",
+    "auth"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "dotenv": "^16.4.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
